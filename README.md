@@ -107,6 +107,15 @@ This page provides transaction-level visibility, including product information, 
 - Dashboard screenshots.
 - Transaction-level performance analysis.
 
+## Dashboard Screenshots
+
+### 1. Revenue & Profitability Dashboard
+
+![Revenue and Profitability Dashboard](Screenshots/Revenue-Profitability-Dashboard.png)
+
+### 2. Transaction Details Dashboard
+
+![Transaction Details Dashboard](Screenshots/Transaction-Details-Dashboard.png)
 ## Project Author
 
 **Shofas Faith Obadiah**  
